@@ -1,0 +1,578 @@
+{
+  "usr_9999288090147c9c42447286": {
+    "similarity_threshold": 0.45,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "India",
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Chennai",
+      "Pune",
+      "Remote"
+    ],
+    "level_filters": [
+      "intern",
+      "internship",
+      "entry level",
+      "junior",
+      "new grad",
+      "graduate"
+    ],
+    "check_interval_hours": 2,
+    "auto_apply_threshold": 0.25,
+    "auto_apply_enabled": true,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_9999288090147c9c42447286",
+    "updated_at": "2026-10-28T08:14:32.050160+00:00"
+  },
+  "usr_230b76152b7efe1f3306d1e1": {
+    "similarity_threshold": 0.2,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "Mumbai",
+      "Pune"
+    ],
+    "level_filters": [
+      "junior",
+      "entry level"
+    ],
+    "check_interval_hours": 4,
+    "auto_apply_threshold": 0.35,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_230b76152b7efe1f3306d1e1",
+    "updated_at": "2026-10-28T08:14:37.297437+00:00"
+  },
+  "usr_068aad0dd196a5c4b7c6220b": {
+    "similarity_threshold": 0.45,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "India",
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Chennai",
+      "Pune",
+      "Remote"
+    ],
+    "level_filters": [
+      "intern",
+      "internship",
+      "entry level",
+      "junior",
+      "new grad",
+      "graduate"
+    ],
+    "check_interval_hours": 2,
+    "auto_apply_threshold": 0.25,
+    "auto_apply_enabled": true,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_068aad0dd196a5c4b7c6220b",
+    "updated_at": "2026-10-28T08:16:44.718635+00:00"
+  },
+  "usr_c3a99e882e3852f4483735a2": {
+    "similarity_threshold": 0.2,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "Mumbai",
+      "Pune"
+    ],
+    "level_filters": [
+      "junior",
+      "entry level"
+    ],
+    "check_interval_hours": 4,
+    "auto_apply_threshold": 0.35,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_c3a99e882e3852f4483735a2",
+    "updated_at": "2026-10-28T08:16:48.934729+00:00"
+  },
+  "usr_03711951c0b1708a4106960d": {
+    "similarity_threshold": 0.45,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "India",
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Chennai",
+      "Pune",
+      "Remote"
+    ],
+    "level_filters": [
+      "intern",
+      "internship",
+      "entry level",
+      "junior",
+      "new grad",
+      "graduate"
+    ],
+    "check_interval_hours": 2,
+    "auto_apply_threshold": 0.25,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_03711951c0b1708a4106960d",
+    "updated_at": "2026-10-28T08:34:50.813841+00:00"
+  },
+  "usr_b1666592848f6ea6bade9e54": {
+    "similarity_threshold": 0.2,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "Mumbai",
+      "Pune"
+    ],
+    "level_filters": [
+      "junior",
+      "entry level"
+    ],
+    "check_interval_hours": 4,
+    "auto_apply_threshold": 0.35,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_b1666592848f6ea6bade9e54",
+    "updated_at": "2026-10-28T08:34:51.485660+00:00"
+  },
+  "usr_ce79bc39f8bebf244e814ec6": {
+    "similarity_threshold": 0.45,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "India",
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Chennai",
+      "Pune",
+      "Remote"
+    ],
+    "level_filters": [
+      "intern",
+      "internship",
+      "entry level",
+      "junior",
+      "new grad",
+      "graduate"
+    ],
+    "check_interval_hours": 2,
+    "auto_apply_threshold": 0.25,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_ce79bc39f8bebf244e814ec6",
+    "updated_at": "2026-10-28T08:38:35.402112+00:00"
+  },
+  "usr_c3c6906036dec603432f311a": {
+    "similarity_threshold": 0.2,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "Mumbai",
+      "Pune"
+    ],
+    "level_filters": [
+      "junior",
+      "entry level"
+    ],
+    "check_interval_hours": 4,
+    "auto_apply_threshold": 0.35,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_c3c6906036dec603432f311a",
+    "updated_at": "2026-10-28T08:38:36.082129+00:00"
+  },
+  "usr_2fdf5889d04c8ecb92bb07b6": {
+    "similarity_threshold": 0.45,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "India",
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Chennai",
+      "Pune",
+      "Remote"
+    ],
+    "level_filters": [
+      "intern",
+      "internship",
+      "entry level",
+      "junior",
+      "new grad",
+      "graduate"
+    ],
+    "check_interval_hours": 2,
+    "auto_apply_threshold": 0.25,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_2fdf5889d04c8ecb92bb07b6",
+    "updated_at": "2026-10-28T12:41:33.537575+00:00"
+  },
+  "usr_9642eb4576c7a24c930c748b": {
+    "similarity_threshold": 0.2,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "Mumbai",
+      "Pune"
+    ],
+    "level_filters": [
+      "junior",
+      "entry level"
+    ],
+    "check_interval_hours": 4,
+    "auto_apply_threshold": 0.35,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_9642eb4576c7a24c930c748b",
+    "updated_at": "2026-10-28T12:41:34.362769+00:00"
+  },
+  "usr_62a3a70df4cba9e34cbc641c": {
+    "similarity_threshold": 0.45,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "India",
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Chennai",
+      "Pune",
+      "Remote"
+    ],
+    "level_filters": [
+      "intern",
+      "internship",
+      "entry level",
+      "junior",
+      "new grad",
+      "graduate"
+    ],
+    "check_interval_hours": 2,
+    "auto_apply_threshold": 0.25,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_62a3a70df4cba9e34cbc641c",
+    "updated_at": "2026-10-28T12:54:27.665021+00:00"
+  },
+  "usr_3f6559654a8e14c7cfd755af": {
+    "similarity_threshold": 0.2,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "Mumbai",
+      "Pune"
+    ],
+    "level_filters": [
+      "junior",
+      "entry level"
+    ],
+    "check_interval_hours": 4,
+    "auto_apply_threshold": 0.35,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_3f6559654a8e14c7cfd755af",
+    "updated_at": "2026-10-28T12:54:28.525056+00:00"
+  },
+  "usr_a50501977dc5e823cb5067ce": {
+    "similarity_threshold": 0.45,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "India",
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Chennai",
+      "Pune",
+      "Remote"
+    ],
+    "level_filters": [
+      "intern",
+      "internship",
+      "entry level",
+      "junior",
+      "new grad",
+      "graduate"
+    ],
+    "check_interval_hours": 2,
+    "auto_apply_threshold": 0.25,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_a50501977dc5e823cb5067ce",
+    "updated_at": "2026-10-28T13:21:21.439129+00:00"
+  },
+  "usr_2f8ac90c8482cb669bb782a6": {
+    "similarity_threshold": 0.2,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "Mumbai",
+      "Pune"
+    ],
+    "level_filters": [
+      "junior",
+      "entry level"
+    ],
+    "check_interval_hours": 4,
+    "auto_apply_threshold": 0.35,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_2f8ac90c8482cb669bb782a6",
+    "updated_at": "2026-10-28T13:21:22.317105+00:00"
+  },
+  "usr_4983d5f798cdd5bcc95645aa": {
+    "similarity_threshold": 0.45,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "India",
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Chennai",
+      "Pune",
+      "Remote"
+    ],
+    "level_filters": [
+      "intern",
+      "internship",
+      "entry level",
+      "junior",
+      "new grad",
+      "graduate"
+    ],
+    "check_interval_hours": 2,
+    "auto_apply_threshold": 0.25,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_4983d5f798cdd5bcc95645aa",
+    "updated_at": "2026-10-28T13:52:50.062439+00:00"
+  },
+  "usr_6f67518c17d5a34d4dd8a70c": {
+    "similarity_threshold": 0.2,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "Mumbai",
+      "Pune"
+    ],
+    "level_filters": [
+      "junior",
+      "entry level"
+    ],
+    "check_interval_hours": 4,
+    "auto_apply_threshold": 0.35,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_6f67518c17d5a34d4dd8a70c",
+    "updated_at": "2026-10-28T13:52:50.689100+00:00"
+  },
+  "usr_db7a504ebfbdaebf4fcffe08": {
+    "similarity_threshold": 0.45,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "India",
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Chennai",
+      "Pune",
+      "Remote"
+    ],
+    "level_filters": [
+      "intern",
+      "internship",
+      "entry level",
+      "junior",
+      "new grad",
+      "graduate"
+    ],
+    "check_interval_hours": 2,
+    "auto_apply_threshold": 0.25,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_db7a504ebfbdaebf4fcffe08",
+    "updated_at": "2026-10-28T14:11:40.933189+00:00"
+  },
+  "usr_b67d0bcd544c8951fcb402d6": {
+    "similarity_threshold": 0.2,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "Mumbai",
+      "Pune"
+    ],
+    "level_filters": [
+      "junior",
+      "entry level"
+    ],
+    "check_interval_hours": 4,
+    "auto_apply_threshold": 0.35,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_b67d0bcd544c8951fcb402d6",
+    "updated_at": "2026-10-28T14:11:41.699822+00:00"
+  },
+  "usr_222ea33b470d08764e85a99b": {
+    "similarity_threshold": 0.45,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "India",
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Chennai",
+      "Pune",
+      "Remote"
+    ],
+    "level_filters": [
+      "intern",
+      "internship",
+      "entry level",
+      "junior",
+      "new grad",
+      "graduate"
+    ],
+    "check_interval_hours": 2,
+    "auto_apply_threshold": 0.25,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_222ea33b470d08764e85a99b",
+    "updated_at": "2026-10-28T14:12:27.955818+00:00"
+  },
+  "usr_bbba376b70787a3060ae62b2": {
+    "similarity_threshold": 0.2,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "Mumbai",
+      "Pune"
+    ],
+    "level_filters": [
+      "junior",
+      "entry level"
+    ],
+    "check_interval_hours": 4,
+    "auto_apply_threshold": 0.35,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_bbba376b70787a3060ae62b2",
+    "updated_at": "2026-10-28T14:12:28.593180+00:00"
+  },
+  "usr_14ddec9a5a2c7cfbe27bf06c": {
+    "similarity_threshold": 0.45,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "India",
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Chennai",
+      "Pune",
+      "Remote"
+    ],
+    "level_filters": [
+      "intern",
+      "internship",
+      "entry level",
+      "junior",
+      "new grad",
+      "graduate"
+    ],
+    "check_interval_hours": 2,
+    "auto_apply_threshold": 0.25,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_14ddec9a5a2c7cfbe27bf06c",
+    "updated_at": "2026-10-28T14:19:29.539183+00:00"
+  },
+  "usr_ddfe5efa1e3c7ec26d492811": {
+    "similarity_threshold": 0.2,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "Mumbai",
+      "Pune"
+    ],
+    "level_filters": [
+      "junior",
+      "entry level"
+    ],
+    "check_interval_hours": 4,
+    "auto_apply_threshold": 0.35,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_ddfe5efa1e3c7ec26d492811",
+    "updated_at": "2026-10-28T14:19:30.157397+00:00"
+  },
+  "usr_488202b1f4c5ee119ef3236d": {
+    "similarity_threshold": 0.45,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "India",
+      "Bangalore",
+      "Mumbai",
+      "Delhi",
+      "Hyderabad",
+      "Chennai",
+      "Pune",
+      "Remote"
+    ],
+    "level_filters": [
+      "intern",
+      "internship",
+      "entry level",
+      "junior",
+      "new grad",
+      "graduate"
+    ],
+    "check_interval_hours": 2,
+    "auto_apply_threshold": 0.25,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_488202b1f4c5ee119ef3236d",
+    "updated_at": "2026-10-28T14:20:13.509439+00:00"
+  },
+  "usr_5fe77b5470cbfb757281a0de": {
+    "similarity_threshold": 0.2,
+    "prefer_remote": false,
+    "preferred_locations": [
+      "Mumbai",
+      "Pune"
+    ],
+    "level_filters": [
+      "junior",
+      "entry level"
+    ],
+    "check_interval_hours": 4,
+    "auto_apply_threshold": 0.35,
+    "auto_apply_enabled": false,
+    "unstop_include_hackathons": true,
+    "cover_letter_template": "Hi, I am a {level} student with strong skills in {top_skills}. I am very interested in the {title} role at {company} and believe my background makes me a strong candidate. Please find my resume attached. Looking forward to hearing from you!\n",
+    "user_id": "usr_5fe77b5470cbfb757281a0de",
+    "updated_at": "2026-10-28T14:20:14.583763+00:00"
+  }
+}

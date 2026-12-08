@@ -1,0 +1,312 @@
+{
+  "users": {
+    "default_user": {},
+    "usr_97ac27e45f0d091dac7c230f": {
+      "count-job-1": {
+        "job_id": "count-job-1",
+        "title": "",
+        "company": "",
+        "url": "",
+        "source": "",
+        "location": "",
+        "score": 0,
+        "saved_at": "2026-10-28T14:03:25.045176+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_e399364fd3e1fabf5b100078": {
+      "job-user-a-exclusive": {
+        "job_id": "job-user-a-exclusive",
+        "title": "",
+        "company": "",
+        "url": "",
+        "source": "",
+        "location": "",
+        "score": 0,
+        "saved_at": "2026-10-28T14:03:26.370982+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_7fd711a8e153eb32014594f9": {
+      "test-workflow-role-101": {
+        "job_id": "test-workflow-role-101",
+        "title": "",
+        "company": "",
+        "url": "",
+        "source": "",
+        "location": "",
+        "score": 0,
+        "saved_at": "2026-10-28T14:03:26.873299+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_f8d44e68980a765ec6637eb5": {
+      "count-job-1": {
+        "job_id": "count-job-1",
+        "title": "Role 1",
+        "company": "",
+        "url": "",
+        "source": "",
+        "location": "",
+        "score": 0,
+        "saved_at": "2026-10-28T14:04:35.475338+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_fb3053fb87ea734a64af8cab": {
+      "job-user-a-exclusive": {
+        "job_id": "job-user-a-exclusive",
+        "title": "Exclusive Python Role",
+        "company": "Private Co",
+        "url": "https://example.com/a",
+        "source": "",
+        "location": "",
+        "score": 0.95,
+        "saved_at": "2026-10-28T14:04:36.406907+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_5024a9ee33a3fa6313b57a11": {
+      "test-workflow-role-101": {
+        "job_id": "test-workflow-role-101",
+        "title": "Junior Python Developer",
+        "company": "Workflow Corp",
+        "url": "https://example.com/jobs/101",
+        "source": "",
+        "location": "Remote",
+        "score": 0.88,
+        "saved_at": "2026-10-28T14:04:36.608723+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_424b66644fcd4ae8116319d1": {
+      "count-job-1": {
+        "id": "count-job-1",
+        "job_id": "count-job-1",
+        "title": "Role 1",
+        "company": "",
+        "url": "",
+        "source": "",
+        "location": "",
+        "score": 0,
+        "saved_at": "2026-10-28T14:07:34.611412+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_1a568a1d35087d8e2aa846bc": {
+      "job-user-a-exclusive": {
+        "id": "job-user-a-exclusive",
+        "job_id": "job-user-a-exclusive",
+        "title": "Exclusive Python Role",
+        "company": "Private Co",
+        "url": "https://example.com/a",
+        "source": "",
+        "location": "",
+        "score": 0.95,
+        "saved_at": "2026-10-28T14:07:35.740824+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_2ef8b9182f32c5232c885767": {
+      "test-workflow-role-101": {
+        "id": "test-workflow-role-101",
+        "job_id": "test-workflow-role-101",
+        "title": "Junior Python Developer",
+        "company": "Workflow Corp",
+        "url": "https://example.com/jobs/101",
+        "source": "",
+        "location": "Remote",
+        "score": 0.88,
+        "saved_at": "2026-10-28T14:07:35.969586+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_7fde2a1460f400f94c3ff3b1": {
+      "count-job-1": {
+        "id": "count-job-1",
+        "job_id": "count-job-1",
+        "title": "Role 1",
+        "company": "",
+        "url": "",
+        "source": "",
+        "location": "",
+        "score": 0,
+        "saved_at": "2026-10-28T14:08:36.124309+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_9e657deecdd962035c0fd6f4": {
+      "job-user-a-exclusive": {
+        "id": "job-user-a-exclusive",
+        "job_id": "job-user-a-exclusive",
+        "title": "Exclusive Python Role",
+        "company": "Private Co",
+        "url": "https://example.com/a",
+        "source": "",
+        "location": "",
+        "score": 0.95,
+        "saved_at": "2026-10-28T14:08:37.220269+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_b923c91c4ee0af8a91ccbb06": {
+      "test-workflow-role-101": {
+        "id": "test-workflow-role-101",
+        "job_id": "test-workflow-role-101",
+        "title": "Junior Python Developer",
+        "company": "Workflow Corp",
+        "url": "https://example.com/jobs/101",
+        "source": "",
+        "location": "Remote",
+        "score": 0.88,
+        "saved_at": "2026-10-28T14:08:37.620439+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_71577b87c6a10522a8d985c5": {
+      "count-job-1": {
+        "id": "count-job-1",
+        "job_id": "count-job-1",
+        "title": "Role 1",
+        "company": "",
+        "url": "",
+        "source": "",
+        "location": "",
+        "score": 0,
+        "saved_at": "2026-10-28T14:11:14.787156+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_3ce0d43fad947cf7decfd6ff": {
+      "job-user-a-exclusive": {
+        "id": "job-user-a-exclusive",
+        "job_id": "job-user-a-exclusive",
+        "title": "Exclusive Python Role",
+        "company": "Private Co",
+        "url": "https://example.com/a",
+        "source": "",
+        "location": "",
+        "score": 0.95,
+        "saved_at": "2026-10-28T14:11:15.342083+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_d584d0790b17f2280e0229be": {},
+    "usr_05fc0d356ace539b700d3320": {
+      "count-job-1": {
+        "id": "count-job-1",
+        "job_id": "count-job-1",
+        "title": "Role 1",
+        "company": "",
+        "url": "",
+        "source": "",
+        "location": "",
+        "score": 0,
+        "saved_at": "2026-10-28T14:11:42.632804+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_06b4e00cc722ee499b59e7cd": {
+      "job-user-a-exclusive": {
+        "id": "job-user-a-exclusive",
+        "job_id": "job-user-a-exclusive",
+        "title": "Exclusive Python Role",
+        "company": "Private Co",
+        "url": "https://example.com/a",
+        "source": "",
+        "location": "",
+        "score": 0.95,
+        "saved_at": "2026-10-28T14:11:43.820179+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_d3e70628c27ec6c07820d015": {},
+    "usr_99c0f07a46e8f51bad09df0c": {
+      "count-job-1": {
+        "id": "count-job-1",
+        "job_id": "count-job-1",
+        "title": "Role 1",
+        "company": "",
+        "url": "",
+        "source": "",
+        "location": "",
+        "score": 0,
+        "saved_at": "2026-10-28T14:12:51.809762+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_4705a8f819a8ab0df8921551": {
+      "job-user-a-exclusive": {
+        "id": "job-user-a-exclusive",
+        "job_id": "job-user-a-exclusive",
+        "title": "Exclusive Python Role",
+        "company": "Private Co",
+        "url": "https://example.com/a",
+        "source": "",
+        "location": "",
+        "score": 0.95,
+        "saved_at": "2026-10-28T14:12:52.818025+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_ef6e084d0d87a6dceab97267": {},
+    "usr_551743bb686ca685cb7a5357": {
+      "count-job-1": {
+        "id": "count-job-1",
+        "job_id": "count-job-1",
+        "title": "Role 1",
+        "company": "",
+        "url": "",
+        "source": "",
+        "location": "",
+        "score": 0,
+        "saved_at": "2026-10-28T14:19:30.714611+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_ed37e0d3e2ad2b5a23dc139d": {
+      "job-user-a-exclusive": {
+        "id": "job-user-a-exclusive",
+        "job_id": "job-user-a-exclusive",
+        "title": "Exclusive Python Role",
+        "company": "Private Co",
+        "url": "https://example.com/a",
+        "source": "",
+        "location": "",
+        "score": 0.95,
+        "saved_at": "2026-10-28T14:19:31.682221+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_6a560b0c2fc8d1c3ee3f99fe": {},
+    "usr_586bda6a49a73a7366c71c6b": {
+      "count-job-1": {
+        "id": "count-job-1",
+        "job_id": "count-job-1",
+        "title": "Role 1",
+        "company": "",
+        "url": "",
+        "source": "",
+        "location": "",
+        "score": 0,
+        "saved_at": "2026-10-28T14:20:52.575691+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_bc1542a0d3bcaad06b893880": {
+      "job-user-a-exclusive": {
+        "id": "job-user-a-exclusive",
+        "job_id": "job-user-a-exclusive",
+        "title": "Exclusive Python Role",
+        "company": "Private Co",
+        "url": "https://example.com/a",
+        "source": "",
+        "location": "",
+        "score": 0.95,
+        "saved_at": "2026-10-28T14:20:53.514267+00:00",
+        "role_family": ""
+      }
+    },
+    "usr_5b21914fea03eedc2a98bbe5": {}
+  }
+}
